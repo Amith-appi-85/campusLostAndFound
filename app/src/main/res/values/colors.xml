@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="accent">#FF6F00</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#F5F7FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#2E7D32</color>
+    <color name="error">#C62828</color>
+    <color name="warning">#F57F17</color>
+    <color name="lost_color">#E53935</color>
+    <color name="found_color">#43A047</color>
+    <color name="claimed_color">#F57C00</color>
+    <color name="resolved_color">#00897B</color>
+
+    <!-- Finder Info -->
+    <color name="finder_info_bg">#FFF3E0</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#1565C0</color>
+    <color name="gradient_end">#0D47A1</color>
+
+    <!-- Divider -->
+    <color name="divider">#EEEEEE</color>
+
+    <!-- AI Feature Colors -->
+    <color name="ai_purple">#7C4DFF</color>
+    <color name="confidence_high">#2E7D32</color>
+    <color name="confidence_medium">#F57C00</color>
+    <color name="confidence_low">#C62828</color>
+    <color name="ai_match_bg">#F3E5F5</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

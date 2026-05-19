@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Campus Lost &amp; Found</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Reconnecting You With What Matters</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="sign_up">Sign Up</string>
+
+    <!-- Signup -->
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Join our campus community</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="btn_signup">Create Account</string>
+    <string name="have_account">Already have an account? </string>
+    <string name="sign_in">Sign In</string>
+
+    <!-- Home -->
+    <string name="home_title">Dashboard</string>
+    <string name="home_greeting">Hello, %s!</string>
+    <string name="home_subtitle">What would you like to do?</string>
+    <string name="post_lost_item">Report Lost Item</string>
+    <string name="post_found_item">Report Found Item</string>
+    <string name="view_all_items">View All Items</string>
+    <string name="my_profile">My Profile</string>
+
+    <!-- Post Lost Item -->
+    <string name="post_lost_title">Report Lost Item</string>
+    <string name="item_name_hint">Item Name</string>
+    <string name="item_description_hint">Description</string>
+    <string name="item_location_hint">Last Seen Location</string>
+    <string name="item_date_hint">Date Lost</string>
+    <string name="item_contact_hint">Contact Info</string>
+    <string name="btn_submit">Submit Report</string>
+
+    <!-- Post Found Item -->
+    <string name="post_found_title">Report Found Item</string>
+    <string name="found_location_hint">Where Found</string>
+    <string name="found_date_hint">Date Found</string>
+
+    <!-- Item List -->
+    <string name="item_list_title">All Items</string>
+    <string name="filter_all">All</string>
+    <string name="filter_lost">Lost</string>
+    <string name="filter_found">Found</string>
+    <string name="no_items">No items to display</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="btn_logout">Logout</string>
+    <string name="logout_confirm">Are you sure you want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="items_posted">Items Posted</string>
+    <string name="member_since">Member Since</string>
+
+    <!-- Claim/Report Workflow -->
+    <string name="btn_i_found_this">I Found This!</string>
+    <string name="btn_this_is_mine">This is Mine!</string>
+    <string name="btn_mark_found">Mark as Resolved</string>
+
+    <!-- Dialog: I Found This (for Lost items) -->
+    <string name="dialog_found_title">I Found This Item!</string>
+    <string name="dialog_found_subtitle">Help the owner get their item back</string>
+    <string name="finder_phone_hint">Your Phone Number</string>
+    <string name="finder_location_hint">Where did you find it?</string>
+
+    <!-- Dialog: This is Mine (for Found items) -->
+    <string name="dialog_claim_title">This is My Item!</string>
+    <string name="dialog_claim_subtitle">Prove this item belongs to you</string>
+    <string name="claimant_name_hint">Your Full Name</string>
+    <string name="claimant_phone_hint">Your Phone Number</string>
+
+    <string name="dialog_submit">Submit</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="claim_submitted">Submitted! The poster has been notified.</string>
+    <string name="item_marked_found">Item marked as resolved!</string>
+    <string name="error_fill_fields">Please fill in all fields</string>
+    <string name="finder_info_title">Someone found your item!</string>
+
+    <!-- Messages -->
+    <string name="login_success">Login successful!</string>
+    <string name="signup_success">Account created successfully!</string>
+    <string name="item_posted">Item reported successfully!</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_signup_failed">Signup failed. Please try again.</string>
+    <string name="loading">Please wait…</string>
+
+    <!-- Badge Labels -->
+    <string name="badge_lost">LOST</string>
+    <string name="badge_found">FOUND</string>
+    <string name="badge_claimed">CLAIMED</string>
+    <string name="badge_resolved">RESOLVED</string>
+
+    <!-- Adapter Strings -->
+    <string name="posted_by_format">Posted by: %s</string>
+    <string name="claimant_info_title">Someone claims this is theirs!</string>
+    <string name="mark_as_retrieved">Mark as Retrieved</string>
+    <string name="mark_as_returned">Mark as Returned</string>
+
+    <!-- AI Features -->
+    <string name="ai_checking">AI is checking your submission…</string>
+    <string name="moderation_warning_title">Submission Warning</string>
+    <string name="moderation_duplicate_title">Possible Duplicate</string>
+    <string name="moderation_spam_title">Content Flagged</string>
+    <string name="submit_anyway">Submit Anyway</string>
+    <string name="moderation_confidence">AI Confidence: %d%%</string>
+    <string name="possible_matches">🔍 Possible Matches</string>
+    <string name="confidence_percent">%d%%</string>
+    <string name="match_found_item">Found: %s</string>
+    <string name="dismiss_match">Dismiss</string>
+    <string name="no_matches">No matches found yet</string>
+    <string name="matches_count">%d match(es)</string>
+    <string name="match_notification_title">Possible Match Found!</string>
+
+</resources>
